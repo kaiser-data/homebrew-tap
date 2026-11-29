@@ -5,13 +5,13 @@
 class FreeLlmProxyRouter < Formula
   desc "One OpenAI-compatible endpoint over every free LLM API tier"
   homepage "https://github.com/kaiser-data/free-llm-proxy-router"
-  version "0.1.10"
+  version "0.1.11"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kaiser-data/free-llm-proxy-router/releases/download/v0.1.10/free-llm-proxy-router_0.1.10_darwin_amd64.tar.gz"
-      sha256 "53028db8775ec467a0ab4a5e43534528e975061b2d9546a0ee7e72dba02749c8"
+      url "https://github.com/kaiser-data/free-llm-proxy-router/releases/download/v0.1.11/free-llm-proxy-router_0.1.11_darwin_amd64.tar.gz"
+      sha256 "56e944f604cb0c649d51de6c8e8da02dec6393a7a048750445f826ff377ff7da"
 
       define_method(:install) do
         libexec.install "free-llm-proxy", "free-llm-scan", "free-llm-bench", "configs"
@@ -19,8 +19,8 @@ class FreeLlmProxyRouter < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kaiser-data/free-llm-proxy-router/releases/download/v0.1.10/free-llm-proxy-router_0.1.10_darwin_arm64.tar.gz"
-      sha256 "c70fe2a6a1be4f1bf5cc4604eb85f0eb54838b6d8b4c720d7f3692cccf5e27b6"
+      url "https://github.com/kaiser-data/free-llm-proxy-router/releases/download/v0.1.11/free-llm-proxy-router_0.1.11_darwin_arm64.tar.gz"
+      sha256 "de8011943d39c9b3f540dd2e78abb862781256ba9a80ba775c72ee01f7670c2f"
 
       define_method(:install) do
         libexec.install "free-llm-proxy", "free-llm-scan", "free-llm-bench", "configs"
@@ -31,24 +31,24 @@ class FreeLlmProxyRouter < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kaiser-data/free-llm-proxy-router/releases/download/v0.1.10/free-llm-proxy-router_0.1.10_linux_amd64.tar.gz"
-      sha256 "1ae98ebb9579b4805d9a34cb3a436a238fad4758d93279b1d3f3e893db5d08c4"
+      url "https://github.com/kaiser-data/free-llm-proxy-router/releases/download/v0.1.11/free-llm-proxy-router_0.1.11_linux_amd64.tar.gz"
+      sha256 "d969090d248e554dbaf3159f4925fda9962c1b7349506d1456e724e8c1d2cc3b"
       define_method(:install) do
         libexec.install "free-llm-proxy", "free-llm-scan", "free-llm-bench", "configs"
         bin.install_symlink libexec/"free-llm-proxy", libexec/"free-llm-scan", libexec/"free-llm-bench"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/kaiser-data/free-llm-proxy-router/releases/download/v0.1.10/free-llm-proxy-router_0.1.10_linux_armv6.tar.gz"
-      sha256 "90d01842a64c7443c0d5d9f81462b025d6269b94dd1b239493c8598a833b618d"
+      url "https://github.com/kaiser-data/free-llm-proxy-router/releases/download/v0.1.11/free-llm-proxy-router_0.1.11_linux_armv6.tar.gz"
+      sha256 "d5247980a44bbe3c0eef509b9d1dbe7b69eb2199c9927d2a3c9574a7026a2988"
       define_method(:install) do
         libexec.install "free-llm-proxy", "free-llm-scan", "free-llm-bench", "configs"
         bin.install_symlink libexec/"free-llm-proxy", libexec/"free-llm-scan", libexec/"free-llm-bench"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kaiser-data/free-llm-proxy-router/releases/download/v0.1.10/free-llm-proxy-router_0.1.10_linux_arm64.tar.gz"
-      sha256 "b5a80fb86869443badcdd8b1b5b466dbf0faba71acf14fe9a5506c2db6c295ff"
+      url "https://github.com/kaiser-data/free-llm-proxy-router/releases/download/v0.1.11/free-llm-proxy-router_0.1.11_linux_arm64.tar.gz"
+      sha256 "9b2601a8b9a0220525f79fb07feed93876ed78786f046cf3cbfbdd3a5bcfc9d5"
       define_method(:install) do
         libexec.install "free-llm-proxy", "free-llm-scan", "free-llm-bench", "configs"
         bin.install_symlink libexec/"free-llm-proxy", libexec/"free-llm-scan", libexec/"free-llm-bench"
